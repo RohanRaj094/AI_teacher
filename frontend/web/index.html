@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI Teacher — Multimodal Conversational Intelligent Tutoring Platform with Interruption-Aware Lesson Continuity, Digital Whiteboard, Voice, and Study Material RAG.">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="AI Teacher">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>AI Teacher — Intelligent Tutoring Platform</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background-color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #app-loader {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      gap: 14px;
+      color: #0f172a;
+    }
+    .spinner {
+      width: 38px;
+      height: 38px;
+      border: 3.5px solid #dbeafe;
+      border-top-color: #2563eb;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div id="app-loader">
+    <div class="spinner"></div>
+    <div style="font-weight: 700; font-size: 18px;">AI Teacher</div>
+    <div style="font-size: 13px; color: #64748b;">Loading Intelligent Tutoring Classroom...</div>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
